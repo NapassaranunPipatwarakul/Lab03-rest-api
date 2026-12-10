@@ -1,0 +1,245 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Lab P03 - Computer Store API",
+    "collectionId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+    "dateExported": "2026-12-10T14:52:53.024Z",
+    "version": "1.4",
+    "folders": [
+        {
+            "_id": "f9fcff41-2320-4537-84c7-4c8b98bd00d5",
+            "name": "Negative Test Cases",
+            "containerId": "",
+            "created": "2026-12-10T14:45:40.161Z",
+            "sortNum": 10000
+        },
+        {
+            "_id": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "Postive Test Cases",
+            "containerId": "",
+            "created": "2026-12-10T14:45:55.676Z",
+            "sortNum": 20000
+        }
+    ],
+    "requests": [
+        {
+            "_id": "91a71363-6eaf-4367-aad7-02d82164b806",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "1",
+            "url": "http://localhost:3000/categories",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2026-12-10T14:35:27.257Z",
+            "modified": "2026-12-10T14:35:27.257Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\":\"Storage\", \"description\":\"อุปกรณ์เก็บข้อมูล\"}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "cb6e27b3-fe04-41bb-9109-39091dc7f56b",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "2",
+            "url": "http://localhost:3000/products",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2026-12-10T14:37:17.014Z",
+            "modified": "2026-12-10T14:37:17.014Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\":\"NVMe SSD 2 TB\", \"price\":8400, \"stock\":10, \"categoryId\":3}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "804e662c-0cd8-4a95-abef-8b7eff4c1372",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "3",
+            "url": "http://localhost:3000/products",
+            "method": "GET",
+            "sortNum": 30000,
+            "created": "2026-12-10T14:39:51.324Z",
+            "modified": "2026-12-10T14:39:51.324Z",
+            "headers": []
+        },
+        {
+            "_id": "551d3dd1-fef9-4b43-93ee-13f65d1b8e0e",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "4",
+            "url": "http://localhost:3000/products/5",
+            "method": "PATCH",
+            "sortNum": 40000,
+            "created": "2026-12-10T14:40:11.857Z",
+            "modified": "2026-12-10T14:40:11.857Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"price\":9440}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "b81da30f-6ad6-44ef-9c8b-8fdde4795ff0",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "5ก",
+            "url": "http://localhost:3000/products/5/stock",
+            "method": "PATCH",
+            "sortNum": 50000,
+            "created": "2026-12-10T14:42:39.971Z",
+            "modified": "2026-12-10T14:42:39.971Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"quantity\":5}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "bfd46b5f-6bb3-42a9-a918-b76e2eb94cfe",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "5ข",
+            "url": "http://localhost:3000/products/5/stock",
+            "method": "PATCH",
+            "sortNum": 60000,
+            "created": "2026-12-10T14:42:46.982Z",
+            "modified": "2026-12-10T14:42:46.982Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"quantity\":-3}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "4bb67836-2b0b-47e1-8073-f89092370e81",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "6",
+            "url": "http://localhost:3000/categories/summary",
+            "method": "GET",
+            "sortNum": 70000,
+            "created": "2026-12-10T14:44:38.028Z",
+            "modified": "2026-12-10T14:44:38.028Z",
+            "headers": []
+        },
+        {
+            "_id": "a6d4889b-1fee-40f5-8300-fe8888d3ad53",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "eb1c26cb-3d07-4107-9399-5ea758c137c0",
+            "name": "7",
+            "url": "http://localhost:3000/products/5",
+            "method": "DELETE",
+            "sortNum": 80000,
+            "created": "2026-12-10T14:45:00.210Z",
+            "modified": "2026-12-10T14:45:00.210Z",
+            "headers": []
+        },
+        {
+            "_id": "8f3ddf04-accc-400e-bb6e-58e683b32abc",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "f9fcff41-2320-4537-84c7-4c8b98bd00d5",
+            "name": "1",
+            "url": "http://localhost:3000/products",
+            "method": "POST",
+            "sortNum": 90000,
+            "created": "2026-12-10T14:46:15.888Z",
+            "modified": "2026-12-10T14:46:15.888Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\": \"GPU\", \"price\": -100, \"stock\": 5, \"categoryId\": 1}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "6616a455-8761-45f5-ac6c-0973e065d974",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "f9fcff41-2320-4537-84c7-4c8b98bd00d5",
+            "name": "2",
+            "url": "http://localhost:3000/products",
+            "method": "POST",
+            "sortNum": 100000,
+            "created": "2026-12-10T14:47:38.934Z",
+            "modified": "2026-12-10T14:47:38.934Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\": \"\", \"price\": 1500, \"stock\": 5, \"categoryId\": 1}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "c75f48ce-eac9-43eb-8c76-eea95a94df70",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "f9fcff41-2320-4537-84c7-4c8b98bd00d5",
+            "name": "3",
+            "url": "http://localhost:3000/products/9999",
+            "method": "GET",
+            "sortNum": 110000,
+            "created": "2026-12-10T14:48:16.359Z",
+            "modified": "2026-12-10T14:48:16.359Z",
+            "headers": []
+        },
+        {
+            "_id": "17088c88-22d9-4d4d-843c-2016815323a6",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "f9fcff41-2320-4537-84c7-4c8b98bd00d5",
+            "name": "4",
+            "url": "http://localhost:3000/products/4/stock",
+            "method": "PATCH",
+            "sortNum": 120000,
+            "created": "2026-12-10T14:49:32.129Z",
+            "modified": "2026-12-10T14:49:32.129Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"quantity\":-999}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "9dc3fedf-4880-4103-a4e1-3d4c14b36198",
+            "colId": "b5bb27b4-cb92-4b0f-bdd3-68d49fed32e1",
+            "containerId": "f9fcff41-2320-4537-84c7-4c8b98bd00d5",
+            "name": "5",
+            "url": "http://localhost:3000/products",
+            "method": "POST",
+            "sortNum": 130000,
+            "created": "2026-12-10T14:50:18.177Z",
+            "modified": "2026-12-10T14:50:18.177Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{\"name\": \"Mouse\", \"price\": 800, \"stock\": 5, \"categoryId\": 1, \"isAdmin\": true}"
+                ],
+                "form": []
+            }
+        }
+    ],
+    "ref": "9TIAFwkAWWnycPDfMqsHZGrshzrWfGXhsW0uqD6sRfj9ZMa_aElL547MvDuj-SlRfAQGPd-5Vxj8Dt-DkOJ4Ig"
+}
